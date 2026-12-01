@@ -1,0 +1,13 @@
+.git
+.vs
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/.vscode
+.env
+.env.*
+!.env.example
+**/appsettings.Development.json
+**/*.user
+**/*.suo

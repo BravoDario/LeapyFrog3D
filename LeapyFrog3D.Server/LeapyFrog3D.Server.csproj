@@ -4,10 +4,11 @@
     <TargetFramework>net9.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>LeapyFrog3D.Server-local</UserSecretsId>
     <SpaRoot>..\leapyfrog3d.client\</SpaRoot>
     <SpaProxyLaunchCommand>npm run dev</SpaProxyLaunchCommand>
     <SpaClientLaunchCommand>npm run dev</SpaClientLaunchCommand>
-    <SpaProxyServerUrl>https://localhost:5173</SpaProxyServerUrl>
+    <SpaProxyServerUrl>https://localhost:49548</SpaProxyServerUrl>
   </PropertyGroup>
 
   <ItemGroup>
